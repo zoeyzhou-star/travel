@@ -1,0 +1,6 @@
+{
+  "name": "Kansai Big Data Travel Guide",
+  "description": "基于全球大数据分析的日本关西（大阪、京都、神户、奈良、宇治）一站式景点、美食与购物决策指南，提供空间双语、避坑提示、Tabelog评分以及实时人流量监控。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
